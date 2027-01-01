@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'com.cloudhop.game'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.cloudhop.game'
+        minSdk 26
+        targetSdk 34
+        versionCode 27
+        versionName '1.26'
+    }
+    packagingOptions { jniLibs { useLegacyPackaging true } }
+    androidResources { noCompress += ['wav','tflite','ogg'] }
+}
+dependencies { implementation fileTree(dir: 'libs', include: ['*.jar']) }

@@ -1,0 +1,14 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="runner" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/paired_game">
+        <intent android:action="com.cloudhop.game.RUN" android:targetPackage="com.cloudhop.game" android:targetClass="com.cloudhop.game.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="untimed" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/untimed_game">
+        <intent android:action="com.cloudhop.game.UNTIMED" android:targetPackage="com.cloudhop.game" android:targetClass="com.cloudhop.game.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="classic" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/classic_game">
+        <intent android:action="com.cloudhop.game.CLASSIC" android:targetPackage="com.cloudhop.game" android:targetClass="com.cloudhop.game.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="practice" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/practice">
+        <intent android:action="com.cloudhop.game.PRACTICE" android:targetPackage="com.cloudhop.game" android:targetClass="com.cloudhop.game.MainActivity" />
+    </shortcut>
+</shortcuts>

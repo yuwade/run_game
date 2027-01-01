@@ -1,0 +1,12 @@
+跃动狐岛 / Run Game
+Copyright yuwade
+
+The original source code, build scripts and tests are licensed under Apache-2.0.
+Original illustrations, icons, game branding, music and sound effects are
+reserved by their rights holders. They are included for personal builds and
+testing of this project. The source license does not grant rights to reuse or
+redistribute those assets. Replace them or obtain permission before distributing
+modified builds.
+
+MoveNet and TensorFlow Lite are third-party works. See THIRD_PARTY_MOTION.md
+and app/src/main/assets/LICENSE-TFLite.txt for their notices and terms.

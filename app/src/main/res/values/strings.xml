@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">跃动狐岛</string>
+    <string name="paired_game">限时挑战</string>
+    <string name="untimed_game">动作通关</string>
+    <string name="practice">单机练习</string>
+    <string name="classic_game">经典跑酷</string>
+</resources>
